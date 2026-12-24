@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mrmhk497-gif.github.io/azanify/sitemap.xml
